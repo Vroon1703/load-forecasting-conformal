@@ -1,0 +1,26 @@
+{
+    "id": "38F79495",
+    "path": "~/load_forecasting_cp/scripts/models.R",
+    "project_path": "scripts/models.R",
+    "type": "r_source",
+    "hash": "3574573156",
+    "contents": "",
+    "dirty": false,
+    "created": 1774812727276.0,
+    "source_on_save": false,
+    "relative_order": 4,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "15,23",
+        "scrollLine": "3"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1774813579,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1774813579345,
+    "read_only": false,
+    "read_only_alternatives": []
+}

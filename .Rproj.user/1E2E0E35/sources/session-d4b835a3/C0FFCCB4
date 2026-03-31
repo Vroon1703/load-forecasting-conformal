@@ -1,0 +1,26 @@
+{
+    "id": "C0FFCCB4",
+    "path": "~/load_forecasting_cp/scripts/evaluation.R",
+    "project_path": "scripts/evaluation.R",
+    "type": "r_source",
+    "hash": "2674921039",
+    "contents": "",
+    "dirty": false,
+    "created": 1774813756185.0,
+    "source_on_save": false,
+    "relative_order": 6,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "55,30",
+        "scrollLine": "31"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1774813763,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1774813763377,
+    "read_only": false,
+    "read_only_alternatives": []
+}

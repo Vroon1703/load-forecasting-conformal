@@ -1,0 +1,6 @@
+data/
+outputs/
+*.rds
+*.csv
+.Rhistory
+.RData

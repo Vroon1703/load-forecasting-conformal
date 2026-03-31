@@ -1,0 +1,12 @@
+library(data.table)
+library(jsonlite)
+
+df <- readRDS("outputs/cp_results.rds")
+
+# Convert datetime to string
+df[, Datetime := as.character(Datetime)]
+
+# Save JSON
+write_json(df, "outputs/data.json", pretty = TRUE)
+
+cat("✅ JSON exported\n")

@@ -1,0 +1,26 @@
+{
+    "id": "FFFA752B",
+    "path": "~/load_forecasting_cp/scripts/conformal.R",
+    "project_path": "scripts/conformal.R",
+    "type": "r_source",
+    "hash": "1849603736",
+    "contents": "",
+    "dirty": false,
+    "created": 1774813695296.0,
+    "source_on_save": false,
+    "relative_order": 5,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "61,36",
+        "scrollLine": "37"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1774813702,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1774813702851,
+    "read_only": false,
+    "read_only_alternatives": []
+}

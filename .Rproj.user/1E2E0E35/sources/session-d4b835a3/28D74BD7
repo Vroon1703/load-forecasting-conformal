@@ -1,0 +1,26 @@
+{
+    "id": "28D74BD7",
+    "path": "~/load_forecasting_cp/app.R",
+    "project_path": "app.R",
+    "type": "r_source",
+    "hash": "1155285862",
+    "contents": "",
+    "dirty": false,
+    "created": 1774971777860.0,
+    "source_on_save": false,
+    "relative_order": 7,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "41,34",
+        "scrollLine": "17"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1774971786,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1774971786548,
+    "read_only": false,
+    "read_only_alternatives": []
+}
